@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - granny
+  - noiseobject
+  - golv
+  - beartrap
+  - BearTrapActivated
+  - ammo
+  - granpa
+  - Noice
+  - water
+  - noiseobject_grandpa
+  - shotgun
+  - concrete
+  - grass
+  - noiseobject_nos
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Moves
+  - Water
+  - UI
+  - Door
+  - Item
+  - PostProcessing
+  - Player
+  - GrannyParent
+  - Grandpa
+  - Ground
+  - Non-Ground
+  - RG
+  - EnemyPass
+  - Gun
+  - GrandpaArm
+  - StairColliders
+  - CollisionIgnoreItemPlayer
+  - Spider
+  - NosArea
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
